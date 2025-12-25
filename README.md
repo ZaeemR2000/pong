@@ -36,23 +36,6 @@ Core Classes:
 - GameEvent: Event-driven system for tracking collisions, scoring, input toggles, and state changes
 
 
-PROJECT STRUCTURE
-audio-pong/
-│
-├── index.html
-├── pong-styles.css
-├── icon.png
-│
-├── javascript/
-│   ├── pong-audio.js
-│   ├── pong-classes.js
-│   ├── pong-events.js
-│   ├── pong-util.js
-│   └── pong-index.js
-│
-└── README.md
-
-
 AUDIO
 Audio effects are implemented using Tone.js.
 Sound triggers are tied to game events such as collisions and scoring.
@@ -70,8 +53,8 @@ LEARNING OUTCOMES
 
 HOW TO RUN
 1. Clone the repository:
-   git clone https://github.com/ZaeemR2000/audio-pong.git
-
+   git clone https://github.com/ZaeemR2000/pong.git
+   
 2. Open index.html in a browser.
    Best experienced in Chrome or Firefox.
 
